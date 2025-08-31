@@ -1,0 +1,16 @@
+{
+    "property_id": "PRO-2024-0124",
+    "contact_name": "John Smith",
+    "contact_email": "john.smith@email.com",
+    "contact_type": "Secondary",
+    "year_built": "1990",
+    "square_footage": "1800",
+    "lot_size": "0.35",
+    "date_extracted": "2025-02-06",
+    "street_number": "123",
+    "street_name": "Oak Street",
+    "city": "Anytown",
+    "state": "AT",
+    "zip_code": "67890",
+    "country": "Canada"
+}

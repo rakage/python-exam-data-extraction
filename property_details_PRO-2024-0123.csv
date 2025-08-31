@@ -1,0 +1,2 @@
+property_id,contact_name,contact_email,contact_type,year_built,square_footage,lot_size,date_extracted,street_number,street_name,city,state,zip_code,country
+PRO-2024-0123,Jane Doe,john.doe@email.com,Primary,1983,2400,0.25,2025-02-06,742,Evergreen Terrace,Springfield,ST,12345,United States

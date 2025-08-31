@@ -1,0 +1,16 @@
+{
+    "property_id": "PRO-2024-0123",
+    "contact_name": "Jane Doe",
+    "contact_email": "john.doe@email.com",
+    "contact_type": "Primary",
+    "year_built": "1983",
+    "square_footage": "2400",
+    "lot_size": "0.25",
+    "date_extracted": "2025-02-06",
+    "street_number": "742",
+    "street_name": "Evergreen Terrace",
+    "city": "Springfield",
+    "state": "ST",
+    "zip_code": "12345",
+    "country": "United States"
+}
